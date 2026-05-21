@@ -1,0 +1,6 @@
+.vercel
+.vercel/output
+node_modules
+vendor
+.DS_Store
+*.log

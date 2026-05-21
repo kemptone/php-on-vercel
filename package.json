@@ -1,0 +1,14 @@
+{
+  "name": "php-on-vercel-demo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Minimal proof of concept for running PHP on Vercel with the community runtime.",
+  "scripts": {
+    "deploy": "vercel",
+    "deploy:prod": "vercel --prod",
+    "vercel:build": "vercel build"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
